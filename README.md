@@ -19,6 +19,9 @@ This should take no more than **1 hour**.
 5.  **Submit**:
     *   Paste your **GitHub Repository Link** and **Live Website Link** in the Rebase LMS dashboard.
 
+### Live Url
+*   https://rebase-assessment-frontend.vercel.app/
+
 ### What I Added
 *   Installed cors and nodemon
 *   Added the frontend url as origin to cors origin and the methods called to tighten security
